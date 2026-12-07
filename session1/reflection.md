@@ -1,8 +1,8 @@
-\# Session 1 Reflection
+# Session 1 Reflection
 
 
 
-\## Q1. Why is a commit history useful when maintaining software?
+## Q1. Why is a commit history useful when maintaining software?
 
 
 
@@ -12,7 +12,7 @@ A commit history helps me track what changed in a file and when the change was m
 
 
 
-\## Q2. What is the difference between Git and GitHub?
+## Q2. What is the difference between Git and GitHub?
 
 
 
@@ -22,7 +22,7 @@ Git is the version control tool I used on my laptop to track changes in my `scm-
 
 
 
-\## Q3. What risk does using a branch and a pull request reduce?
+## Q3. What risk does using a branch and a pull request reduce?
 
 
 
@@ -32,7 +32,7 @@ Using a branch reduces the risk of adding an unfinished or incorrect change to `
 
 
 
-\## Q4. Which commands changed my computer, and which changed GitHub?
+## Q4. Which commands changed my computer, and which changed GitHub?
 
 
 
@@ -42,31 +42,19 @@ I used `git add` and `git commit` to record changes to `README.md` in the reposi
 
 
 
-\## Git Concept Table
+## Git Concept Table
 
 
 
 | Term | Meaning |
-
 |---|---|
-
 | Repository | A project repository stores files and their commit history so I can look back at earlier versions. |
-
 | Working tree | The working tree contains the files I can open and edit in my project folder, such as `README.md`. |
-
 | Staging area | The staging area holds the changes I select with `git add` for my next commit. |
-
 | Commit | A commit records a snapshot of my staged work with a message, such as `Add Session 1 notes`. |
-
 | Branch | A branch lets me work on a separate line of development, as I did with `session1-notes`. |
-
 | Merge | A merge brings the work from one branch into another, as when I merged `session1-notes` into `main`. |
-
 | Remote | A remote is a saved connection to another repository, such as `origin` pointing to my repository on GitHub. |
-
 | Push | I use `git push` to send local commits to the remote repository. |
-
 | Pull | I use `git pull` to download changes from the remote and bring them into my current branch. |
-
 | Clone | I use `git clone` to create a local copy of a repository, as I did for the teammate folder. |
-
